@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova Studio — Contact</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">Nova<span>Studio</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Contact</span>
+      <h1>Tell us about what you are building.</h1>
+      <p class="lead">
+        Share a brief summary of your timeline and goals. We reply within one business day.
+      </p>
+    </section>
+
+    <div class="form-card">
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" placeholder="Jordan Patel" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Work Email</label>
+          <input id="email" name="email" type="email" placeholder="jordan@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="service">Service Needed</label>
+          <select id="service" name="service">
+            <option value="marketing">Marketing Website ($1,800)</option>
+            <option value="product">Product &amp; Brand Site ($4,200)</option>
+            <option value="retainer">Monthly UI Support ($1,200/mo)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Project Details</label>
+          <textarea id="message" name="message" placeholder="What pages do you need, and when do you plan to launch?"></textarea>
+        </div>
+
+        <button class="btn btn-primary" type="submit">Send Inquiry</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Nova Studio. All rights reserved.</span>
+      <span>hello@novastudio.example</span>
+    </div>
+  </footer>
+</body>
+</html>
